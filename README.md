@@ -33,7 +33,6 @@ speakers.html
 call-for-papers.html
 schedule.html
 organizers.html
-sponsors.html
 contact.html
 style.css
 README.md
@@ -41,4 +40,4 @@ README.md
 
 ## Editing
 
-The site intentionally uses plain HTML and one CSS file. Speaker statuses, talk titles, sponsors, contact email, OpenReview link, venue, and exact date are marked TBC and should be updated before public launch.
+The site intentionally uses plain HTML and one CSS file. The site intentionally uses plain HTML and one CSS file. Update links, venue details, and the final program as they become available.
