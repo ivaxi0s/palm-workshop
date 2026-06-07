@@ -1,32 +1,44 @@
-# PALM Workshop Website
+# PALM 2026 Workshop Website
 
-Static GitHub Pages website for the **Personalized, Aligned, Long-Term Memory for AI Systems (PALM) Workshop**.
+Simple static website for the PALM 2026 workshop.
 
-## Files
+## Local preview
 
-- `index.html` — one-page workshop website.
-- `styles.css` — responsive styling.
-- `assets/palm-mark.svg` — abstract hero illustration.
-- `assets/favicon.svg` — site icon.
-- `.nojekyll` — disables Jekyll processing on GitHub Pages.
+Open `index.html` in a browser.
 
-## Deploy on GitHub Pages
+## Publish as a GitHub Pages project site
 
-1. Create a repository, for example `palm-workshop.github.io` or `palm-workshop-2026`.
-2. Upload these files to the repository root.
-3. Go to **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select the `main` branch and `/root` folder.
-6. Save. GitHub Pages will publish the site after the first build.
+Create a repository named `palm-workshop` under `ivaxi0s`, then place these files at the repository root.
 
-## Places to update before launch
+Expected URL:
 
-Search for `TBC` in `index.html` and replace:
+```text
+https://ivaxi0s.github.io/palm-workshop/
+```
 
-- Exact workshop location and date.
-- OpenReview submission link.
-- Speaker status and talk titles.
-- Panelist list.
-- Contact email.
-- Program committee final list.
-- Sponsors and logos, if applicable.
+In GitHub:
+
+1. Go to repository **Settings**.
+2. Open **Pages**.
+3. Set source to **Deploy from a branch**.
+4. Select branch `main` and folder `/root`.
+5. Save.
+
+## File structure
+
+```text
+index.html
+about.html
+speakers.html
+call-for-papers.html
+schedule.html
+organizers.html
+sponsors.html
+contact.html
+style.css
+README.md
+```
+
+## Editing
+
+The site intentionally uses plain HTML and one CSS file. Speaker statuses, talk titles, sponsors, contact email, OpenReview link, venue, and exact date are marked TBC and should be updated before public launch.
